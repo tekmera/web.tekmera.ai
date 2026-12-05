@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://tekmera.ai/sitemap.xml
+Sitemap: https://www.tekmera.ai/sitemap.xml

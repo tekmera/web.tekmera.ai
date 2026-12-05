@@ -11,14 +11,17 @@ export const metadata: Metadata = {
   },
   description:
     "Tekmera helps founders and organizations turn deep expertise into working products and systems. Translate, shape, and ship the right first version.",
-  metadataBase: new URL("https://tekmera.ai"),
+  metadataBase: new URL("https://www.tekmera.ai"),
+  alternates: {
+    canonical: "./",
+  },
   openGraph: {
     type: "website",
     title: "Tekmera | Translate Expertise Into Products and Systems",
     description:
       "Tekmera helps founders and organizations turn deep expertise into working products and systems. Translate, shape, and ship the right first version.",
     images: [
-      "https://tekmera.ai/david-kershaw.png",
+      "https://www.tekmera.ai/david-kershaw.png",
     ],
   },
   twitter: {
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
     description:
       "Tekmera helps founders and organizations turn deep expertise into working products and systems. Translate, shape, and ship the right first version.",
     images: [
-      "https://tekmera.ai/david-kershaw.png",
+      "https://www.tekmera.ai/david-kershaw.png",
     ],
   },
   authors: [{ name: "Tekmera" }],
