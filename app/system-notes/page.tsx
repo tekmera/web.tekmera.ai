@@ -86,6 +86,14 @@ export default function SystemNotesPage() {
           <ul className="space-y-3">
             <li>
               <Link
+                href="/system-notes/rebuilding-wispr-in-two-days"
+                className="text-foreground hover:text-primary transition-colors font-medium leading-snug block"
+              >
+                Rebuilding Wispr&apos;s Hold-to-Talk Dictation in Two Days
+              </Link>
+            </li>
+            <li>
+              <Link
                 href="/system-notes/workfront-mcp-actually-unlocks"
                 className="text-foreground hover:text-primary transition-colors font-medium leading-snug block"
               >
